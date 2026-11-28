@@ -79,6 +79,8 @@ Full details: [`docs/reproducing.md`](docs/reproducing.md).
 | [docs/materials-overview.md](docs/materials-overview.md) | Original overview of the manuscript materials |
 
 ## 📝 Citation
+
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 See [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
 ## ⚖️ Licence
